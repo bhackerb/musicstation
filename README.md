@@ -51,7 +51,7 @@ pip install yt-dlp
 
 1. Go to [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
 2. Create a new app
-3. Set the Redirect URI to `http://localhost:8888/callback/spotify`
+3. Set the Redirect URI to `https://127.0.0.1:8888/callback/spotify`
 4. Copy your Client ID and Client Secret
 
 ```bash
@@ -74,7 +74,7 @@ ytmusicapi oauth
 
 ```bash
 python main.py web
-# Open http://localhost:8888
+# Open https://127.0.0.1:8888 (accept the self-signed cert warning)
 ```
 
 1. Connect your Spotify account (click the auth button)

@@ -9,6 +9,9 @@ yt-dlp>=2024.0
 rich>=13.0
 prompt-toolkit>=3.0
 
+# SSL for Spotify HTTPS redirect
+pyopenssl>=24.0
+
 # Utilities
 python-dotenv>=1.0
 requests>=2.31

@@ -24,11 +24,13 @@ def run_web():
 
     app = create_app()
     print(f"\n  Music Station - Web UI")
-    print(f"  Open http://localhost:{Config.FLASK_PORT} in your browser\n")
+    print(f"  Open https://127.0.0.1:{Config.FLASK_PORT} in your browser")
+    print(f"  (Your browser will warn about the self-signed cert - that's expected, click through it)\n")
     app.run(
         host="0.0.0.0",
         port=Config.FLASK_PORT,
         debug=False,
+        ssl_context="adhoc",
     )
 
 
